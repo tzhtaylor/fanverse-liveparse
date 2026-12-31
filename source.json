@@ -1,19 +1,19 @@
 {
   "apiVersion": 1,
-  "generatedAt": "2026-12-31T11:23:52Z",
+  "generatedAt": "2026-12-31T13:48:21Z",
   "sourceName": "Fanverse 自定义订阅源",
   "plugins": [
     {
       "pluginId": "fanverse",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "platform": "fanverse",
       "platformName": "Fanverse",
       "platformDescription": "Fanverse 音乐节与演出活动直播",
-      "zipURL": "https://tzhtaylor.github.io/fanverse-liveparse/fanverse-1.0.2.zip?sha256=f98eb8233b117a4dcac14954c934bb2194d0826a9354ed46fede8fb63ae8a07c",
+      "zipURL": "https://tzhtaylor.github.io/fanverse-liveparse/fanverse-1.0.3.zip?sha256=fea0345b3d205eefc44507cd9c79069c8e5124089387cc968489b2ac267b3afc",
       "zipURLs": [
-        "https://tzhtaylor.github.io/fanverse-liveparse/fanverse-1.0.2.zip?sha256=f98eb8233b117a4dcac14954c934bb2194d0826a9354ed46fede8fb63ae8a07c"
+        "https://tzhtaylor.github.io/fanverse-liveparse/fanverse-1.0.3.zip?sha256=fea0345b3d205eefc44507cd9c79069c8e5124089387cc968489b2ac267b3afc"
       ],
-      "sha256": "f98eb8233b117a4dcac14954c934bb2194d0826a9354ed46fede8fb63ae8a07c",
+      "sha256": "fea0345b3d205eefc44507cd9c79069c8e5124089387cc968489b2ac267b3afc",
       "auth": {
         "required": false,
         "credentialKinds": [],
@@ -47,6 +47,7 @@
         }
       },
       "changelog": [
+        "1.0.3：支持 Kick 主备频道，修复活动切换直播源后无可用线路的问题。",
         "1.0.2：接入 Fanverse 官方 Twitch 公共聊天，支持匿名实时弹幕、心跳和独立会话。",
         "1.0.1：修复部分 iOS 宿主缺少时间接口时活动列表加载失败的问题。",
         "1.0.0：支持活动日程、关键词搜索、分享链接和公开 HLS 直播。"

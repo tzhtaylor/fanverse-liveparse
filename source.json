@@ -1,0 +1,62 @@
+{
+  "apiVersion": 1,
+  "generatedAt": "2026-12-31T11:23:52Z",
+  "sourceName": "Fanverse 自定义订阅源",
+  "plugins": [
+    {
+      "pluginId": "fanverse",
+      "version": "1.0.2",
+      "platform": "fanverse",
+      "platformName": "Fanverse",
+      "platformDescription": "Fanverse 音乐节与演出活动直播",
+      "zipURL": "https://tzhtaylor.github.io/fanverse-liveparse/fanverse-1.0.2.zip?sha256=f98eb8233b117a4dcac14954c934bb2194d0826a9354ed46fede8fb63ae8a07c",
+      "zipURLs": [
+        "https://tzhtaylor.github.io/fanverse-liveparse/fanverse-1.0.2.zip?sha256=f98eb8233b117a4dcac14954c934bb2194d0826a9354ed46fede8fb63ae8a07c"
+      ],
+      "sha256": "f98eb8233b117a4dcac14954c934bb2194d0826a9354ed46fede8fb63ae8a07c",
+      "auth": {
+        "required": false,
+        "credentialKinds": [],
+        "supportsStatusCheck": false,
+        "supportsValidation": false
+      },
+      "capabilities": {
+        "categories": {
+          "status": "available"
+        },
+        "rooms": {
+          "status": "available"
+        },
+        "playback": {
+          "status": "available"
+        },
+        "search": {
+          "status": "available"
+        },
+        "roomDetail": {
+          "status": "available"
+        },
+        "liveState": {
+          "status": "available"
+        },
+        "shareResolve": {
+          "status": "available"
+        },
+        "danmaku": {
+          "status": "available"
+        }
+      },
+      "changelog": [
+        "1.0.2：接入 Fanverse 官方 Twitch 公共聊天，支持匿名实时弹幕、心跳和独立会话。",
+        "1.0.1：修复部分 iOS 宿主缺少时间接口时活动列表加载失败的问题。",
+        "1.0.0：支持活动日程、关键词搜索、分享链接和公开 HLS 直播。"
+      ],
+      "visibility": "public",
+      "icon": "assets/live_card_fanverse.png",
+      "iosIcon": "assets/live_card_fanverse.png",
+      "tvosIcon": "assets/live_card_fanverse.png",
+      "macosIcon": "assets/live_card_fanverse.png",
+      "iconURL": "https://tzhtaylor.github.io/fanverse-liveparse/assets/live_card_fanverse.png"
+    }
+  ]
+}
